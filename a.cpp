@@ -139,7 +139,7 @@ int main()
 
     for (int i = 0; i < 3; i++)
     {
-
+`
         arr[i]->draw();
         cout << "Area = " << arr[i]->area() << endl;
         cout << "----\n";
